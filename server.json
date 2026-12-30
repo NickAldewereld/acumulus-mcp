@@ -1,0 +1,49 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.NickAldewereld/acumulus-mcp",
+  "title": "Acumulus",
+  "description": "Let AI assistants read and update your Acumulus bookkeeping administration.",
+  "version": "0.1.1",
+  "websiteUrl": "https://easeo.nl/diensten/acumulus-mcp",
+  "repository": {
+    "url": "https://github.com/NickAldewereld/acumulus-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "acumulus-mcp",
+      "version": "0.1.1",
+      "runtimeHint": "uvx",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "ACUMULUS_CONTRACT_CODE",
+          "description": "Acumulus contract code",
+          "isRequired": true,
+          "isSecret": false
+        },
+        {
+          "name": "ACUMULUS_USERNAME",
+          "description": "Acumulus username",
+          "isRequired": true,
+          "isSecret": false
+        },
+        {
+          "name": "ACUMULUS_API_TOKEN",
+          "description": "Acumulus API token",
+          "isRequired": true,
+          "isSecret": true
+        },
+        {
+          "name": "ACUMULUS_TESTMODE",
+          "description": "Set to 1 to validate writes without saving them",
+          "isRequired": false,
+          "isSecret": false
+        }
+      ]
+    }
+  ]
+}

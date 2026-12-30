@@ -1,5 +1,9 @@
 # acumulus-mcp
 
+<!-- mcp-name: io.github.NickAldewereld/acumulus-mcp -->
+
+[![acumulus-mcp MCP server](https://glama.ai/mcp/servers/NickAldewereld/acumulus-mcp/badges/score.svg)](https://glama.ai/mcp/servers/NickAldewereld/acumulus-mcp)
+
 MCP server for [Acumulus](https://www.acumulus.nl/) — let an AI assistant
 (Claude Desktop, Claude Code, Cursor, …) read and modify your Acumulus
 administration through natural language, over the official Acumulus API.
