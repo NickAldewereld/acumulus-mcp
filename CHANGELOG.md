@@ -2,6 +2,11 @@
 
 All notable changes to this project are documented here.
 
+## [0.1.1] - 2026-12-30
+
+### Added
+- Listed in the official MCP Registry as `io.github.NickAldewereld/acumulus-mcp` (`server.json`, ownership marker in the README, publish step in the release workflow).
+
 ## [0.1.0] - 2026-10-14
 
 Initial release.
