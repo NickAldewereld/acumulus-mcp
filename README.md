@@ -3,6 +3,7 @@
 <!-- mcp-name: io.github.NickAldewereld/acumulus-mcp -->
 
 [![acumulus-mcp MCP server](https://glama.ai/mcp/servers/NickAldewereld/acumulus-mcp/badges/score.svg)](https://glama.ai/mcp/servers/NickAldewereld/acumulus-mcp)
+[![Acumulus MCP on mcprush](https://mcprush.com/badge/acumulus-mcp/compact.svg)](https://mcprush.com/to/acumulus-mcp?ref=badge)
 
 MCP server for [Acumulus](https://www.acumulus.nl/) — let an AI assistant
 (Claude Desktop, Claude Code, Cursor, …) read and modify your Acumulus
